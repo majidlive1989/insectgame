@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insectgame</title>
+  </head>
+  <body class="h-screen bg-[#516dff] overflow-hidden">
+    <main class="h-[100%]">
+      <div
+        class="allScreen flex flex-col justify-center items-center h-screen gap-5"
+      >
+        <h1 class="text-[32px] text-white">Catch The Insect</h1>
+        <button
+          id="start"
+          class="bg-white p-4 text-[#516dff] text-[14px] rounded-2xl"
+        >
+          Play Game
+        </button>
+      </div>
+      <div
+        class="allScreen flex flex-col justify-center items-center h-screen gap-10"
+      >
+        <h1 class="text-[32px] text-white">What is your "favorite" insect?</h1>
+        <ul class="flex gap-6">
+          <li>
+            <button
+              class="selectBtnInsect border-2 rounded-sm group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-2"
+            >
+              <p class="text-white text-[14px] group-hover:text-[#516dff]">
+                Fly
+              </p>
+              <img
+                class="w-[100px] h-[100px] object-contain"
+                src="./src/imge/fly_PNG3946.png"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              class="selectBtnInsect border-2 rounded-sm group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-4"
+            >
+              <p class="text-white text-[14px] group-hover:text-[#516dff]">
+                Mosquito
+              </p>
+              <img
+                class="w-[100px] h-[100px] object-contain"
+                src="./src/imge/mosquito_PNG18175.png"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              class="selectBtnInsect border-2 rounded-sm group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center gap-4"
+            >
+              <p class="text-white text-[14px] group-hover:text-[#516dff]">
+                Spider
+              </p>
+              <img
+                class="w-[100px] h-[100px] object-contain"
+                src="./src/imge/spider_PNG12.png"
+              />
+            </button>
+          </li>
+          <li>
+            <button
+              class="selectBtnInsect border-2 rounded-sm group border-white p-6 w-[150px] h-[150px] flex flex-col justify-center items-center"
+            >
+              <p class="text-white text-[14px] group-hover:text-[#516dff]">
+                Roach
+              </p>
+              <img
+                class="w-[100px] h-[100px] object-contain rounded-md"
+                src="./src/imge/roach_PNG12163.png"
+              />
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div id="containerAdd" class="allScreen h-screen relative">
+        <span class="absolute top-[20px] left-[20px] text-[22px] text-white"
+          >Time: <span id="time"></span
+        ></span>
+        <span class="absolute top-[20px] right-[20px] text-[22px] text-white"
+          >Score: <span id="score"></span
+        ></span>
+        <p id="message" class="text">
+          Are you annoyed yet?
+          <br />
+          You are playing an impossible game!!
+        </p>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
